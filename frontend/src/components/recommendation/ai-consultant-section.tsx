@@ -53,7 +53,7 @@ export function AIConsultantSection({ userProfile, recommendations }: AIConsulta
 
         const data = (await response.json()) as AIConsultantResponse;
         setReport(data);
-      } catch (error) {
+      } catch {
         if (!controller.signal.aborted) {
           setHasError(true);
         }
