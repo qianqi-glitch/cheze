@@ -8,7 +8,7 @@ services:
     envVars:
       - key: DATABASE_URL
         value: sqlite:///./cheze.sqlite3
-      - key: CORS_ORIGINS
+      - key: CORS_ORIGINS_RAW
         value: http://localhost:3000
       - key: DEEPSEEK_API_KEY
         sync: false
